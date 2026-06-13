@@ -1,0 +1,48 @@
+@theme {
+  --color-primary: #1d1d1d;
+  --color-contrast: #ffffff;
+  --color-notice: #DC0019;
+  --color-shop-pay: #5a31f4;
+
+  --color-sport-red: #DC0019;
+  --color-electric-blue: #14A1FF;
+  --color-performance-pink: #E93E51;
+  --color-forest-green: #00834B;
+  --color-warm-gold: #FFC700;
+  --color-surface-light: #F7F7F7;
+  --color-surface-lighter: #F0F0F0;
+  --color-text-secondary: #5F5F5F;
+  --color-text-tertiary: #949494;
+  --color-border-subtle: #D0D0D0;
+
+  --spacing-nav: var(--height-nav);
+  --spacing-screen-no-nav: calc(
+    var(--screen-height, 100vh) - var(--height-nav)
+  );
+  --spacing-mobileGallery: calc(100vw - 3rem);
+  --spacing-prose-narrow: 45ch;
+  --spacing-prose-wide: 80ch;
+
+  --font-body: 'Inter', sans-serif;
+  --font-heading: 'Archivo Narrow', sans-serif;
+
+  --text-display: var(--font-size-display);
+  --text-display-line-height: 1.1;
+  --text-heading: var(--font-size-heading);
+  --text-heading-line-height: 1.25;
+  --text-lead: var(--font-size-lead);
+  --text-lead-line-height: 1.333;
+  --text-copy: var(--font-size-copy);
+  --text-copy-line-height: 1.5;
+  --text-fine: var(--font-size-fine);
+  --text-fine-line-height: 1.333;
+
+  --font-weight-body-weight: 400;
+  --font-weight-body-weight-bold: 600;
+  --font-weight-heading-weight: 700;
+
+  --shadow-border: inset 0px 0px 0px 1px rgb(var(--color-primary) / 0.08);
+  --shadow-dark-header: inset 0px -1px 0px 0px rgba(21, 21, 21, 0.4);
+  --shadow-light-header: inset 0px -1px 0px 0px rgba(21, 21, 21, 0.05);
+}
+

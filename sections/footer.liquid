@@ -1,0 +1,28 @@
+{%- liquid
+  assign container_class = 'border-none'
+-%}
+
+<footer
+  role="contentinfo"
+  class="{{ container_class }} bg-primary text-contrast min-h-[25rem] w-full grid-cols-1 border-b border-border-subtle/20 px-6 py-12 md:grid md:grid-flow-row md:grid-cols-2 md:items-start md:gap-8 md:px-8 lg:grid-cols-[repeat(auto-fill,minmax(260px,1fr))] lg:gap-12 lg:px-12"
+>
+  {%- content_for 'blocks' -%}
+  {%- content_for 'block', type: '_footer-country-selector', id: 'footer-country-selector' -%}
+  <div class="self-end pt-14 text-contrast/50 md:col-span-2 md:pt-8 lg:col-span-full border-t border-contrast/10 mt-8">
+    &copy; {{ 'now' | date: '%Y' }}, {{ shop.name | link_to: routes.root_url, class: 'hover:text-electric-blue transition-colors text-contrast' }}. ALL RIGHTS RESERVED.
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Footer",
+  "blocks": [{ "type": "_footer-menu" }],
+  "default": {
+    "blocks": [
+      {
+        "type": "_footer-menu"
+      }
+    ]
+  }
+}
+{% endschema %}
